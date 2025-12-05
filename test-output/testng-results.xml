@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-04T17:22:49 IST" name="Default suite" finished-at="2025-12-04T17:23:35 IST" duration-ms="46035">
+    <groups>
+    </groups>
+    <test started-at="2025-12-04T17:22:49 IST" name="Default test" finished-at="2025-12-04T17:23:35 IST" duration-ms="46035">
+      <class name="tests.FilterTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:tests.FilterTest@606e4010]" started-at="2025-12-04T17:22:49 IST" name="setUp" finished-at="2025-12-04T17:22:55 IST" duration-ms="6128" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="searchAndAddProductToCart(java.lang.String)[pri:0, instance:tests.FilterTest@606e4010]" started-at="2025-12-04T17:22:55 IST" name="searchAndAddProductToCart" data-provider="searchData" finished-at="2025-12-04T17:23:34 IST" duration-ms="38659" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[cat]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- searchAndAddProductToCart -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:tests.FilterTest@606e4010]" started-at="2025-12-04T17:23:34 IST" name="tearDown" finished-at="2025-12-04T17:23:35 IST" duration-ms="1201" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- tests.FilterTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
